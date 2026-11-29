@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.plcolimited.com/sitemap.xml
+
+# Disallow admin and system directories
+Disallow: /css/
+Disallow: /js/
